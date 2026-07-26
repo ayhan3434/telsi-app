@@ -1,0 +1,42 @@
+name: telsi_app
+description: Telsiz uygulaması
+
+publish_to: 'none'
+version: 1.0.0+2
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.0
+  cloud_firestore: ^5.4.0
+  firebase_storage: ^12.3.0
+  firebase_messaging: ^15.1.0
+  flutter_local_notifications: ^17.2.0
+  agora_rtc_engine: ^6.3.0
+  permission_handler: ^11.1.0
+  geolocator: ^10.1.0
+  google_maps_flutter: ^2.5.0
+  record: ^6.0.0
+  audioplayers: ^6.0.0
+  path_provider: ^2.1.0
+  intl: ^0.20.2
+  flutter_foreground_task: ^8.0.1
+  image_picker: ^1.0.7
+  google_sign_in: ^6.2.1
+  flutter_overlay_window: ^0.5.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/sounds/ptt_start.mp3
+    - assets/sounds/ptt_end.mp3
+    - assets/sounds/alarm.mp3
+
+
